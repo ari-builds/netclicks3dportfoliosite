@@ -3,8 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NetClicksByAri — Premium B2B Growth Agency</title>
+  <title>NetClicks — Premium B2B Growth Agency</title>
   <meta name="description" content="An elite B2B growth agency focused on scaling brands through premium web design, minimalist branding, high-ROI performance advertising, and bespoke AI automation systems." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0a'/%3E%3Cpath d='M10 8 L22 8 L18 16 L22 24 L10 24 L14 16 Z' fill='none' stroke='%2300f2ff' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0a'/%3E%3Cpath d='M10 8 L22 8 L18 16 L22 24 L10 24 L14 16 Z' fill='none' stroke='%2300f2ff' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <meta property="og:title" content="NetClicks — Premium B2B Growth Agency" />
+  <meta property="og:description" content="Premium web design, minimalist branding, high-ROI ad systems, and AI automation for B2B leaders who refuse to blend in." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://netclicksbyari.base44.app" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NetClicks — Premium B2B Growth Agency" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -81,6 +89,7 @@
       display: block;
       width: 100% !important;
       height: 100% !important;
+      pointer-events: none;
     }
 
     .content { position: relative; z-index: 1; }
@@ -97,7 +106,9 @@
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
       border: 1px solid rgba(255,255,255,0.08);
-      transition: transform 0.6s cubic-bezier(0.16,1,0.3,1),
+      transform-style: preserve-3d;
+      perspective: 800px;
+      transition: transform 0.5s cubic-bezier(0.16,1,0.3,1),
                   background 0.6s cubic-bezier(0.16,1,0.3,1),
                   border-color 0.6s cubic-bezier(0.16,1,0.3,1),
                   box-shadow 0.6s cubic-bezier(0.16,1,0.3,1);
@@ -107,7 +118,6 @@
     .glass-card:hover {
       background: rgba(255,255,255,0.08);
       border-color: rgba(255,255,255,0.15);
-      transform: translateY(-6px);
       box-shadow: 0 0 50px rgba(0,242,255,0.08), 0 30px 80px rgba(0,0,0,0.5);
     }
 
@@ -203,12 +213,12 @@
 
     .modal-content {
       width: 90vw;
-      max-width: 800px;
+      max-width: 400px;
       max-height: 90vh;
       background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.08);
       border-radius: 24px;
-      padding: 1.5rem;
+      padding: 2rem;
       backdrop-filter: blur(40px);
       -webkit-backdrop-filter: blur(40px);
       transform: scale(0.92) translateY(30px);
@@ -224,12 +234,12 @@
       position: absolute;
       top: 1rem;
       right: 1rem;
-      width: 36px;
-      height: 36px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.1);
-      color: #fafafa;
+      background: rgba(255,255,255,0.06);
+      border: none;
+      color: #a3a3a3;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -238,7 +248,7 @@
       z-index: 10;
     }
 
-    .modal-close:hover { background: rgba(255,255,255,0.15); }
+    .modal-close:hover { background: rgba(255,255,255,0.12); color: #fafafa; }
 
     .floating-cta {
       position: fixed;
@@ -273,32 +283,25 @@
 
     .floating-cta svg { width: 24px; height: 24px; }
 
-    .cal-iframe {
+    .book-link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
       width: 100%;
-      height: 650px;
-      border: none;
-      border-radius: 16px;
-    }
-
-    .tab-btn {
-      padding: 0.5rem 1.5rem;
-      border-radius: 10px;
-      border: none;
-      background: transparent;
-      color: #737373;
-      font-weight: 500;
-      font-size: 0.875rem;
-      cursor: pointer;
-      transition: all 0.3s;
-      font-family: inherit;
-      white-space: nowrap;
-    }
-
-    .tab-btn:hover { color: #fafafa; }
-
-    .tab-btn.active {
-      background: rgba(255,255,255,0.1);
+      padding: 1rem;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.04);
       color: #fafafa;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.3s;
+    }
+    .book-link:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: rgba(255,255,255,0.2);
+      transform: translateY(-2px);
     }
 
     .nav-link {
@@ -349,19 +352,88 @@
 
     body.modal-open { overflow: hidden; }
 
+    /* ---- Custom Cursor Ring ---- */
+    #cursor-ring {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255,255,255,0.3);
+      background: transparent;
+      transform: translate(-50%, -50%);
+      transition: width 0.3s, height 0.3s, border-color 0.3s, background 0.3s;
+      mix-blend-mode: difference;
+      will-change: transform;
+    }
+    #cursor-ring.hovering {
+      width: 56px;
+      height: 56px;
+      border-color: rgba(0,242,255,0.6);
+      background: rgba(0,242,255,0.06);
+    }
+    @media (hover: none) and (pointer: coarse) {
+      #cursor-ring { display: none; }
+    }
+
+    #hamburger-btn {
+      position: relative;
+      z-index: 60;
+      display: flex;
+      height: 40px;
+      width: 40px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.04);
+      color: #fafafa;
+      cursor: pointer;
+      transition: background 0.3s, border-color 0.3s;
+    }
+    #hamburger-btn:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.2); }
+    #mobile-drawer { pointer-events: none; }
+    #mobile-drawer.active { pointer-events: auto; }
+    .drawer-link {
+      color: #a3a3a3;
+      text-decoration: none;
+      font-size: 1.125rem;
+      font-weight: 500;
+      transition: color 0.3s;
+      position: relative;
+    }
+    .drawer-link:hover { color: #fafafa; }
+    .drawer-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: #00f2ff;
+      transition: width 0.3s;
+    }
+    .drawer-link:hover::after { width: 100%; }
+
     @media (max-width: 640px) {
       .btn-primary, .btn-secondary { padding: 0.75rem 1.5rem; font-size: 0.8125rem; }
-      .cal-iframe { height: 500px; }
       .floating-cta { width: 52px; height: 52px; bottom: 1.25rem; right: 1.25rem; }
     }
 
     @media (max-width: 480px) {
-      .cal-iframe { height: 420px; }
     }
   </style>
 </head>
 <body>
 
+  <div id="page-loader" style="position:fixed;inset:0;z-index:99998;background:#0a0a0a;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;">
+    <div style="width:32px;height:32px;border:2px solid rgba(255,255,255,0.1);border-top-color:#00f2ff;border-radius:50%;animation:loadspin 0.8s linear infinite;"></div>
+    <div style="font-size:12px;color:#737373;font-family:monospace;letter-spacing:0.15em;">LOADING</div>
+  </div>
+  <style>@keyframes loadspin{to{transform:rotate(360deg)}}</style>
+
+  <div id="cursor-ring"></div>
   <div id="three-canvas"></div>
 
   <div class="content">
@@ -370,18 +442,41 @@
     <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500" style="background:transparent">
       <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 sm:px-8">
         <a href="#" class="brand-text text-lg font-bold tracking-tight text-foreground no-underline">
-          NetClicks<span class="text-primary">By</span>Ari
+          NetClicks
         </a>
-        <div class="flex items-center gap-8">
+        <div class="flex items-center gap-3">
           <a href="#services" class="nav-link hidden sm:inline">Services</a>
           <a href="#booking" class="nav-link hidden sm:inline">Book a Meeting</a>
-          <button onclick="openModal()" class="btn-primary text-xs sm:text-sm" style="padding:0.5rem 1.25rem">
+          <button type="button" class="cta-book-btn btn-primary hidden sm:inline-flex text-xs sm:text-sm" style="padding:0.5rem 1.25rem">
             Book Now
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+          <button type="button" id="hamburger-btn" class="sm:hidden" aria-label="Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line id="hl1" x1="4" y1="7" x2="20" y2="7"/>
+              <line id="hl2" x1="4" y1="12" x2="20" y2="12"/>
+              <line id="hl3" x1="4" y1="17" x2="20" y2="17"/>
+            </svg>
           </button>
         </div>
       </div>
     </nav>
+
+    <!-- MOBILE DRAWER -->
+    <div id="mobile-drawer" class="fixed inset-0" style="z-index:55">
+      <div id="drawer-backdrop" class="absolute inset-0 bg-black/60 backdrop-blur-sm opacity-0"></div>
+      <div id="drawer-panel" class="absolute top-0 right-0 h-full w-72 max-w-[85vw] bg-[#0a0a0a]/95 backdrop-blur-2xl border-l border-white/10 p-8 pt-28 translate-x-full">
+        <nav class="flex flex-col gap-6">
+          <a href="#services" class="drawer-link">Services</a>
+          <a href="#booking" class="drawer-link">Book a Meeting</a>
+          <hr class="border-white/5">
+          <button type="button" class="cta-book-btn btn-primary w-full justify-center text-sm">
+            Book Now
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </button>
+        </nav>
+      </div>
+    </div>
 
     <!-- HERO -->
     <section id="hero" class="relative flex min-h-screen items-center justify-center px-6 pt-28 pb-20 sm:px-8 sm:pt-0">
@@ -419,6 +514,58 @@
       </div>
     </section>
 
+    <!-- ABOUT -->
+    <section id="about" class="relative px-6 py-32 sm:px-8 sm:py-44">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-6 text-center">
+          <span class="inline-block rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-widest text-muted-foreground uppercase backdrop-blur-sm">
+            About
+          </span>
+        </div>
+        <div class="mb-16 grid items-center gap-12 lg:grid-cols-2">
+          <div>
+            <h2 class="mb-8 text-3xl font-bold tracking-tight sm:text-5xl">
+              Built by <span class="shimmer-text">Ariana</span>
+            </h2>
+            <blockquote class="relative border-l-2 border-primary pl-6">
+              <p class="text-base leading-relaxed text-muted-foreground sm:text-lg">
+                "I started NetClicks because I saw too many brilliant B2B companies pouring money into digital marketing and getting mediocre results. The problem was never the budget — it was the architecture. Bad funnels, forgettable brands, disconnected campaigns.
+              </p>
+              <p class="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
+                We built NetClicks to be the partner I wish existed — one that combines world-class design, relentless performance optimization, and the latest in AI to create growth systems that actually compound.
+              </p>
+              <p class="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
+                If you're serious about scaling, let's talk. No pitch decks. No fluff. Just a real conversation about what's possible."
+              </p>
+              <footer class="mt-4 text-sm font-semibold text-foreground">&mdash; Ariana</footer>
+            </blockquote>
+          </div>
+          <div class="flex justify-center">
+            <div class="relative flex h-64 w-64 items-center justify-center sm:h-80 sm:w-80">
+              <div class="absolute inset-0 animate-pulse rounded-full bg-gradient-to-br from-primary/20 via-accent/20 to-pink-500/20 blur-3xl"></div>
+              <div class="relative flex h-48 w-48 items-center justify-center rounded-full bg-gradient-to-br from-primary via-accent to-pink-500 sm:h-56 sm:w-56" style="box-shadow:0 0 80px rgba(0,242,255,0.2),0 0 160px rgba(139,92,246,0.1)">
+                <span class="text-6xl font-bold text-background sm:text-7xl">A</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-3">
+          <div class="glass-card rounded-2xl p-6 text-center sm:p-8">
+            <div class="mb-2 text-3xl font-bold text-primary sm:text-4xl">5+</div>
+            <div class="text-sm font-medium text-muted-foreground">Years Experience</div>
+          </div>
+          <div class="glass-card rounded-2xl p-6 text-center sm:p-8">
+            <div class="mb-2 text-3xl font-bold text-accent sm:text-4xl">50+</div>
+            <div class="text-sm font-medium text-muted-foreground">Projects Delivered</div>
+          </div>
+          <div class="glass-card rounded-2xl p-6 text-center sm:p-8">
+            <div class="mb-2 text-3xl font-bold text-pink-500 sm:text-4xl">30+</div>
+            <div class="text-sm font-medium text-muted-foreground">Happy Clients</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- SERVICES -->
     <section id="services" class="relative px-6 py-32 sm:px-8 sm:py-44">
       <div class="mx-auto max-w-6xl">
@@ -439,7 +586,7 @@
             <div class="service-icon mb-6 bg-primary/10 text-primary" style="box-shadow:0 0 20px rgba(0,242,255,0.15)">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
             </div>
-            <h3 class="mb-3 text-xl font-semibold tracking-tight">Premium Web Design</h3>
+            <h3 class="mb-3 text-xl font-semibold tracking-tight tracking-[0.12em]">Premium Web Design</h3>
             <p class="leading-relaxed text-muted-foreground">
               Cinematic, conversion-optimized digital environments that command attention.
               Every pixel engineered for storytelling and performance.
@@ -450,7 +597,7 @@
             <div class="service-icon mb-6 bg-accent/10 text-accent" style="box-shadow:0 0 20px rgba(139,92,246,0.15)">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/></svg>
             </div>
-            <h3 class="mb-3 text-xl font-semibold tracking-tight">Minimalist Branding</h3>
+            <h3 class="mb-3 text-xl font-semibold tracking-tight tracking-[0.12em]">Minimalist Branding</h3>
             <p class="leading-relaxed text-muted-foreground">
               Stripped-down, high-impact identity systems that resonate with elite audiences.
               Less noise. More signal. Unforgettable mark.
@@ -461,7 +608,7 @@
             <div class="service-icon mb-6" style="background:rgba(244,114,182,0.1);color:#f472b6;box-shadow:0 0 20px rgba(244,114,182,0.15)">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
             </div>
-            <h3 class="mb-3 text-xl font-semibold tracking-tight">Performance Advertising</h3>
+            <h3 class="mb-3 text-xl font-semibold tracking-tight tracking-[0.12em]">Performance Advertising</h3>
             <p class="leading-relaxed text-muted-foreground">
               Data-fueled ad ecosystems engineered for measurable ROI.
               Precision targeting meets creative that stops the scroll.
@@ -472,11 +619,103 @@
             <div class="service-icon mb-6" style="background:rgba(251,191,36,0.1);color:#fbbf24;box-shadow:0 0 20px rgba(251,191,36,0.15)">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
             </div>
-            <h3 class="mb-3 text-xl font-semibold tracking-tight">AI Automation</h3>
+            <h3 class="mb-3 text-xl font-semibold tracking-tight tracking-[0.12em]">AI Automation</h3>
             <p class="leading-relaxed text-muted-foreground">
               Bespoke AI workflows that eliminate busywork and multiply your team's output.
               Custom agents, pipelines, and systems built for your stack.
             </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="relative px-6 py-32 sm:px-8 sm:py-44">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-6 text-center">
+          <span class="inline-block rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-widest text-muted-foreground uppercase backdrop-blur-sm">
+            Process
+          </span>
+        </div>
+        <h2 class="mb-20 text-center text-3xl font-bold tracking-tight sm:text-5xl">
+          How We <span class="shimmer-text">Build</span>
+        </h2>
+
+        <!-- Desktop timeline -->
+        <div class="relative hidden sm:block">
+          <div class="absolute left-0 right-0 top-12 h-px bg-gradient-to-r from-primary via-accent to-pink-500 opacity-30"></div>
+          <div class="grid grid-cols-4 gap-8">
+            <div class="process-step flex flex-col items-center text-center">
+              <div class="mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-white/5 border border-white/10 text-2xl" style="box-shadow:0 0 30px rgba(0,242,255,0.1)">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00f2ff" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+              </div>
+              <h3 class="mb-2 text-lg font-semibold">Discovery</h3>
+              <p class="text-sm text-muted-foreground">Understanding your market, goals, and audience.</p>
+            </div>
+            <div class="process-step flex flex-col items-center text-center">
+              <div class="mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-white/5 border border-white/10 text-2xl" style="box-shadow:0 0 30px rgba(139,92,246,0.1)">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              </div>
+              <h3 class="mb-2 text-lg font-semibold">Strategy</h3>
+              <p class="text-sm text-muted-foreground">Blueprinting the architecture and growth plan.</p>
+            </div>
+            <div class="process-step flex flex-col items-center text-center">
+              <div class="mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-white/5 border border-white/10 text-2xl" style="box-shadow:0 0 30px rgba(244,114,182,0.1)">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="1.5" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3 class="mb-2 text-lg font-semibold">Build</h3>
+              <p class="text-sm text-muted-foreground">Designing, developing, and optimizing.</p>
+            </div>
+            <div class="process-step flex flex-col items-center text-center">
+              <div class="mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-white/5 border border-white/10 text-2xl" style="box-shadow:0 0 30px rgba(251,191,36,0.1)">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <h3 class="mb-2 text-lg font-semibold">Launch</h3>
+              <p class="text-sm text-muted-foreground">Deploy, monitor, and iterate.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile timeline -->
+        <div class="relative sm:hidden">
+          <div class="absolute left-12 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-accent to-pink-500 opacity-30"></div>
+          <div class="flex flex-col gap-12">
+            <div class="process-step flex items-start gap-6">
+              <div class="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white/5 border border-white/10" style="box-shadow:0 0 20px rgba(0,242,255,0.1)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00f2ff" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+              </div>
+              <div>
+                <h3 class="mb-1 text-base font-semibold">Discovery</h3>
+                <p class="text-sm text-muted-foreground">Understanding your market, goals, and audience.</p>
+              </div>
+            </div>
+            <div class="process-step flex items-start gap-6">
+              <div class="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white/5 border border-white/10" style="box-shadow:0 0 20px rgba(139,92,246,0.1)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              </div>
+              <div>
+                <h3 class="mb-1 text-base font-semibold">Strategy</h3>
+                <p class="text-sm text-muted-foreground">Blueprinting the architecture and growth plan.</p>
+              </div>
+            </div>
+            <div class="process-step flex items-start gap-6">
+              <div class="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white/5 border border-white/10" style="box-shadow:0 0 20px rgba(244,114,182,0.1)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="1.5" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <h3 class="mb-1 text-base font-semibold">Build</h3>
+                <p class="text-sm text-muted-foreground">Designing, developing, and optimizing.</p>
+              </div>
+            </div>
+            <div class="process-step flex items-start gap-6">
+              <div class="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white/5 border border-white/10" style="box-shadow:0 0 20px rgba(251,191,36,0.1)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <h3 class="mb-1 text-base font-semibold">Launch</h3>
+                <p class="text-sm text-muted-foreground">Deploy, monitor, and iterate.</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -498,35 +737,376 @@
         <h2 class="mb-4 text-center text-3xl font-bold tracking-tight sm:text-5xl">
           Book a <span class="shimmer-text">Meeting</span>
         </h2>
-        <p class="mx-auto mb-14 max-w-xl text-center text-muted-foreground">
-          Choose the session type that fits your stage. We'll take it from there.
+        <p class="mx-auto mb-10 max-w-xl text-center text-muted-foreground">
+          One click opens our floating scheduler. Pick a time that works for you.
         </p>
 
-        <div class="glass rounded-2xl p-4 sm:p-8">
-          <div class="mb-6 flex flex-col items-center justify-between gap-4 sm:flex-row">
-            <div class="flex gap-2 rounded-xl bg-white/5 p-1">
-              <button class="tab-btn active" data-tab="15min" onclick="switchTab('15min')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline;margin-right:6px;vertical-align:middle"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                15 min
-              </button>
-              <button class="tab-btn" data-tab="30min" onclick="switchTab('30min')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline;margin-right:6px;vertical-align:middle"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                30 min
-              </button>
-            </div>
-            <span id="tab-description" class="text-sm text-muted-foreground">Quick call</span>
+        <div class="flex justify-center">
+          <button type="button" class="cta-book-btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Open Scheduler
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="relative px-6 py-32 sm:px-8 sm:py-44">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-6 text-center">
+          <span class="inline-block rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-widest text-muted-foreground uppercase backdrop-blur-sm">
+            Pricing
+          </span>
+        </div>
+        <h2 class="mb-4 text-center text-3xl font-bold tracking-tight sm:text-5xl">
+          Plans That <span class="shimmer-text">Scale</span>
+        </h2>
+        <p class="mx-auto mb-16 max-w-xl text-center text-muted-foreground">
+          Every engagement is custom-scoped. These are starting points for the conversation.
+        </p>
+
+        <div class="grid gap-8 lg:grid-cols-3">
+          <!-- Starter -->
+          <div class="glass-card pricing-card rounded-2xl p-8 sm:p-10">
+            <h3 class="mb-2 text-xl font-semibold">Starter</h3>
+            <div class="mb-6 text-3xl font-bold text-primary">Request a Quote</div>
+            <ul class="mb-8 space-y-3 text-sm text-muted-foreground">
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00f2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Brand audit &amp; competitor analysis
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00f2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                High-converting landing page
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00f2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Ad creative pack (3 concepts)
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00f2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                1-month post-launch support
+              </li>
+            </ul>
+            <a href="#booking" class="btn-primary w-full justify-center text-sm">Talk to Us</a>
           </div>
 
-          <div class="overflow-hidden rounded-xl">
-            <iframe id="cal-iframe" class="cal-iframe" src="https://cal.com/netclicksbyari/15min?embed=true&theme=dark" title="Schedule a meeting" allow="camera; microphone; fullscreen"></iframe>
+          <!-- Growth (Most Popular) -->
+          <div class="glass-card pricing-card rounded-2xl border-primary/30 p-8 sm:p-10 relative" style="box-shadow:0 0 60px rgba(0,242,255,0.08)">
+            <div class="absolute -top-3 left-1/2 -translate-x-1/2 inline-block rounded-full bg-primary px-4 py-1 text-xs font-bold text-background tracking-widest uppercase">
+              Most Popular
+            </div>
+            <h3 class="mb-2 text-xl font-semibold">Growth</h3>
+            <div class="mb-6 text-3xl font-bold text-accent">Request a Quote</div>
+            <ul class="mb-8 space-y-3 text-sm text-muted-foreground">
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Full multi-page website
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Complete branding system
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Ad campaign setup &amp; management
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                AI automation integration
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Ongoing optimization &amp; reporting
+              </li>
+            </ul>
+            <a href="#booking" class="btn-primary w-full justify-center text-sm">Talk to Us</a>
+          </div>
+
+          <!-- Enterprise -->
+          <div class="glass-card pricing-card rounded-2xl p-8 sm:p-10">
+            <h3 class="mb-2 text-xl font-semibold">Enterprise</h3>
+            <div class="mb-6 text-3xl font-bold text-pink-500">Request a Quote</div>
+            <ul class="mb-8 space-y-3 text-sm text-muted-foreground">
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Custom-scoped deliverables
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Dedicated project team
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Full-stack growth engineering
+              </li>
+              <li class="flex items-start gap-3">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+                Priority support &amp; SLAs
+              </li>
+            </ul>
+            <a href="#booking" class="btn-primary w-full justify-center text-sm">Talk to Us</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="mt-8 text-center">
-          <p class="text-sm text-muted-foreground">
-            Prefer a different time?&nbsp;
-            <a href="mailto:hello@netclicksbyari.com" class="font-medium text-primary underline-offset-4 hover:underline">Reach out directly</a>
-          </p>
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="relative px-6 py-32 sm:px-8 sm:py-44">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-6 text-center">
+          <span class="inline-block rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-widest text-muted-foreground uppercase backdrop-blur-sm">
+            Testimonials
+          </span>
+        </div>
+        <h2 class="mb-16 text-center text-3xl font-bold tracking-tight sm:text-5xl">
+          Client <span class="shimmer-text">Results</span>
+        </h2>
+        <div class="grid gap-8 md:grid-cols-3">
+          <div class="glass-card testimonial-card rounded-2xl p-8">
+            <div class="mb-4 flex gap-1">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="mb-6 text-sm leading-relaxed text-muted-foreground italic">
+              "NetClicks completely transformed our digital presence. Our conversion rate doubled within the first month of launch. The team's approach to blending design with performance is unmatched."
+            </p>
+            <div class="flex items-center gap-4">
+              <div class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-primary to-accent text-xs font-bold text-background">JD</div>
+              <div>
+                <div class="text-sm font-semibold">James Donovan</div>
+                <div class="text-xs text-muted-foreground">CEO, TechVista Solutions</div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card testimonial-card rounded-2xl p-8">
+            <div class="mb-4 flex gap-1">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="mb-6 text-sm leading-relaxed text-muted-foreground italic">
+              "The branding system NetClicks built for us is elegant, cohesive, and instantly recognizable. Our team finally has a identity that matches our ambition."
+            </p>
+            <div class="flex items-center gap-4">
+              <div class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-accent to-pink-500 text-xs font-bold text-background">SK</div>
+              <div>
+                <div class="text-sm font-semibold">Sarah Kim</div>
+                <div class="text-xs text-muted-foreground">CMO, Nexus Digital</div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card testimonial-card rounded-2xl p-8">
+            <div class="mb-4 flex gap-1">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="mb-6 text-sm leading-relaxed text-muted-foreground italic">
+              "The AI automation workflows they implemented saved our operations team 20+ hours per week. ROI was immediate and continues to compound. Highly recommended."
+            </p>
+            <div class="flex items-center gap-4">
+              <div class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-pink-500 to-amber-400 text-xs font-bold text-background">MR</div>
+              <div>
+                <div class="text-sm font-semibold">Marcus Rivera</div>
+                <div class="text-xs text-muted-foreground">COO, Altitude Group</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT LOGOS -->
+    <section id="clients" class="relative px-6 py-20 sm:px-8 sm:py-28">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-6 text-center">
+          <span class="inline-block rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-widest text-muted-foreground uppercase backdrop-blur-sm">
+            Trusted By
+          </span>
+        </div>
+        <div class="grid grid-cols-3 items-center gap-6 md:grid-cols-6">
+          <div class="flex h-16 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] px-6 text-xs tracking-widest text-muted uppercase">Client</div>
+          <div class="flex h-16 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] px-6 text-xs tracking-widest text-muted uppercase">Client</div>
+          <div class="flex h-16 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] px-6 text-xs tracking-widest text-muted uppercase">Client</div>
+          <div class="flex h-16 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] px-6 text-xs tracking-widest text-muted uppercase">Client</div>
+          <div class="flex h-16 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] px-6 text-xs tracking-widest text-muted uppercase">Client</div>
+          <div class="flex h-16 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] px-6 text-xs tracking-widest text-muted uppercase">Client</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="relative px-6 py-32 sm:px-8 sm:py-44">
+      <div class="mx-auto max-w-3xl">
+        <div class="mb-6 text-center">
+          <span class="inline-block rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-widest text-muted-foreground uppercase backdrop-blur-sm">
+            FAQ
+          </span>
+        </div>
+        <h2 class="mb-16 text-center text-3xl font-bold tracking-tight sm:text-5xl">
+          Common <span class="shimmer-text">Questions</span>
+        </h2>
+        <div class="faq-list flex flex-col gap-3">
+          <div class="faq-item glass rounded-2xl overflow-hidden">
+            <button class="faq-question flex w-full items-center justify-between px-6 py-5 text-left text-sm font-medium text-foreground sm:text-base" style="cursor:pointer;background:none;border:none;color:inherit;font-family:inherit">
+              <span>What services does NetClicks offer?</span>
+              <svg class="faq-arrow shrink-0 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer px-6 pb-0" style="overflow:hidden;max-height:0">
+              <div class="pb-5 text-sm leading-relaxed text-muted-foreground">Premium web design, minimalist branding, performance advertising, and AI automation systems for B2B companies.</div>
+            </div>
+          </div>
+          <div class="faq-item glass rounded-2xl overflow-hidden">
+            <button class="faq-question flex w-full items-center justify-between px-6 py-5 text-left text-sm font-medium text-foreground sm:text-base" style="cursor:pointer;background:none;border:none;color:inherit;font-family:inherit">
+              <span>How long does a typical project take?</span>
+              <svg class="faq-arrow shrink-0 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer px-6 pb-0" style="overflow:hidden;max-height:0">
+              <div class="pb-5 text-sm leading-relaxed text-muted-foreground">Timelines vary by scope. A landing page can go live in 2-3 weeks. A full brand + website typically takes 6-8 weeks. Enterprise engagements are scoped custom.</div>
+            </div>
+          </div>
+          <div class="faq-item glass rounded-2xl overflow-hidden">
+            <button class="faq-question flex w-full items-center justify-between px-6 py-5 text-left text-sm font-medium text-foreground sm:text-base" style="cursor:pointer;background:none;border:none;color:inherit;font-family:inherit">
+              <span>Do you work with early-stage startups?</span>
+              <svg class="faq-arrow shrink-0 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer px-6 pb-0" style="overflow:hidden;max-height:0">
+              <div class="pb-5 text-sm leading-relaxed text-muted-foreground">We focus on B2B companies ready to scale. If you have product-market fit and revenue, we can help amplify your growth.</div>
+            </div>
+          </div>
+          <div class="faq-item glass rounded-2xl overflow-hidden">
+            <button class="faq-question flex w-full items-center justify-between px-6 py-5 text-left text-sm font-medium text-foreground sm:text-base" style="cursor:pointer;background:none;border:none;color:inherit;font-family:inherit">
+              <span>What makes NetClicks different?</span>
+              <svg class="faq-arrow shrink-0 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer px-6 pb-0" style="overflow:hidden;max-height:0">
+              <div class="pb-5 text-sm leading-relaxed text-muted-foreground">We combine premium design, performance engineering, and AI automation into one integrated growth system — not siloed services.</div>
+            </div>
+          </div>
+          <div class="faq-item glass rounded-2xl overflow-hidden">
+            <button class="faq-question flex w-full items-center justify-between px-6 py-5 text-left text-sm font-medium text-foreground sm:text-base" style="cursor:pointer;background:none;border:none;color:inherit;font-family:inherit">
+              <span>How do we get started?</span>
+              <svg class="faq-arrow shrink-0 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer px-6 pb-0" style="overflow:hidden;max-height:0">
+              <div class="pb-5 text-sm leading-relaxed text-muted-foreground">Book a 15-minute call. No pitch, no pressure. Just a conversation about your goals and whether we're the right fit.</div>
+            </div>
+          </div>
+          <div class="faq-item glass rounded-2xl overflow-hidden">
+            <button class="faq-question flex w-full items-center justify-between px-6 py-5 text-left text-sm font-medium text-foreground sm:text-base" style="cursor:pointer;background:none;border:none;color:inherit;font-family:inherit">
+              <span>Do you offer ongoing support?</span>
+              <svg class="faq-arrow shrink-0 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer px-6 pb-0" style="overflow:hidden;max-height:0">
+              <div class="pb-5 text-sm leading-relaxed text-muted-foreground">Yes. All engagements include post-launch support, and our Growth and Enterprise tiers include continuous optimization.</div>
+            </div>
+          </div>
+          <div class="faq-item glass rounded-2xl overflow-hidden">
+            <button class="faq-question flex w-full items-center justify-between px-6 py-5 text-left text-sm font-medium text-foreground sm:text-base" style="cursor:pointer;background:none;border:none;color:inherit;font-family:inherit">
+              <span>What results can I expect?</span>
+              <svg class="faq-arrow shrink-0 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer px-6 pb-0" style="overflow:hidden;max-height:0">
+              <div class="pb-5 text-sm leading-relaxed text-muted-foreground">Every client is different, but our work consistently drives measurable improvements in conversion rates, brand recognition, and operational efficiency.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="relative px-6 py-32 sm:px-8 sm:py-44">
+      <div class="mx-auto max-w-2xl">
+        <div class="mb-6 text-center">
+          <span class="inline-block rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-widest text-muted-foreground uppercase backdrop-blur-sm">
+            Get in Touch
+          </span>
+        </div>
+        <h2 class="mb-4 text-center text-3xl font-bold tracking-tight sm:text-5xl">
+          Let's <span class="shimmer-text">Talk</span>
+        </h2>
+        <p class="mx-auto mb-12 max-w-xl text-center text-muted-foreground">
+          Fill out the form and we'll get back to you within 24 hours.
+        </p>
+
+        <form id="contact-form" class="flex flex-col gap-5" action="https://script.google.com/macros/s/AKfycbyKTRlqfLAByzVj5mcnfl4tTWcDcrCuhzFzq2bdwCFjJA2QeIKxQzXq3un1B7hgHeFYJg/exec" method="POST">
+          <div>
+            <label for="cf-name" class="mb-2 block text-sm font-medium text-muted-foreground">Name</label>
+            <input type="text" id="cf-name" name="name" required
+              class="contact-input w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-sm text-foreground placeholder-muted outline-none transition-all duration-300 focus:border-primary/50 focus:bg-white/10 focus:shadow-[0_0_30px_rgba(0,242,255,0.08)]"
+              placeholder="Your name" />
+          </div>
+          <div>
+            <label for="cf-email" class="mb-2 block text-sm font-medium text-muted-foreground">Email</label>
+            <input type="email" id="cf-email" name="email" required
+              class="contact-input w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-sm text-foreground placeholder-muted outline-none transition-all duration-300 focus:border-primary/50 focus:bg-white/10 focus:shadow-[0_0_30px_rgba(0,242,255,0.08)]"
+              placeholder="you@company.com" />
+          </div>
+          <div>
+            <label for="cf-service" class="mb-2 block text-sm font-medium text-muted-foreground">Service Interest</label>
+            <select id="cf-service" name="service"
+              class="contact-input w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-sm text-foreground outline-none transition-all duration-300 focus:border-primary/50 focus:bg-white/10 focus:shadow-[0_0_30px_rgba(0,242,255,0.08)]">
+              <option value="" disabled selected class="bg-background">Select a service</option>
+              <option value="Web Design" class="bg-background">Web Design</option>
+              <option value="Branding" class="bg-background">Branding</option>
+              <option value="Advertising" class="bg-background">Advertising</option>
+              <option value="AI Automation" class="bg-background">AI Automation</option>
+              <option value="Other" class="bg-background">Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="cf-message" class="mb-2 block text-sm font-medium text-muted-foreground">Message</label>
+            <textarea id="cf-message" name="message" required rows="5"
+              class="contact-input w-full rounded-xl border border-white/10 bg-white/5 px-5 py-3.5 text-sm text-foreground placeholder-muted outline-none transition-all duration-300 focus:border-primary/50 focus:bg-white/10 focus:shadow-[0_0_30px_rgba(0,242,255,0.08)] resize-y"
+              placeholder="Tell us about your project..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary w-full justify-center text-sm">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div id="form-success" class="hidden text-center text-sm text-primary">Message sent! We'll be in touch soon.</div>
+        </form>
+      </div>
+    </section>
+
+    <!-- BLOG / INSIGHTS -->
+    <section id="blog" class="relative px-6 py-32 sm:px-8 sm:py-44">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-6 text-center">
+          <span class="inline-block rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-widest text-muted-foreground uppercase backdrop-blur-sm">
+            Insights
+          </span>
+        </div>
+        <h2 class="mb-16 text-center text-3xl font-bold tracking-tight sm:text-5xl">
+          Latest <span class="shimmer-text">Thinking</span>
+        </h2>
+        <div class="grid gap-8 md:grid-cols-3">
+          <div class="glass-card blog-card rounded-2xl p-8">
+            <div class="mb-4 text-xs text-muted">June 1, 2026</div>
+            <h3 class="mb-3 text-lg font-semibold leading-snug">The Architecture of High-Converting B2B Landing Pages</h3>
+            <p class="mb-6 text-sm leading-relaxed text-muted-foreground">What separates a good landing page from one that actually converts? It's not just copy or design — it's the underlying architecture...</p>
+            <a href="#" class="text-sm font-medium text-primary no-underline transition-opacity hover:opacity-80">Read More &rarr;</a>
+          </div>
+          <div class="glass-card blog-card rounded-2xl p-8">
+            <div class="mb-4 text-xs text-muted">May 18, 2026</div>
+            <h3 class="mb-3 text-lg font-semibold leading-snug">Why Minimalist Branding Wins in B2B</h3>
+            <p class="mb-6 text-sm leading-relaxed text-muted-foreground">In a crowded market, the brands that cut through are the ones with the clarity to say more with less. Here's why minimalism is a growth strategy...</p>
+            <a href="#" class="text-sm font-medium text-primary no-underline transition-opacity hover:opacity-80">Read More &rarr;</a>
+          </div>
+          <div class="glass-card blog-card rounded-2xl p-8">
+            <div class="mb-4 text-xs text-muted">May 4, 2026</div>
+            <h3 class="mb-3 text-lg font-semibold leading-snug">Building AI Agents That Actually Save Your Team Time</h3>
+            <p class="mb-6 text-sm leading-relaxed text-muted-foreground">Most AI automation fails because it's bolted on, not built in. We share our framework for creating agents that integrate seamlessly...</p>
+            <a href="#" class="text-sm font-medium text-primary no-underline transition-opacity hover:opacity-80">Read More &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
@@ -537,7 +1117,7 @@
         <div class="flex flex-col items-center justify-between gap-8 sm:flex-row">
           <div class="text-center sm:text-left">
             <a href="#" class="text-lg font-bold tracking-tight text-foreground no-underline">
-              NetClicks<span class="text-primary">By</span>Ari
+              NetClicks
             </a>
             <p class="mt-2 text-sm text-muted-foreground">
               Premium B2B growth engineering.
@@ -563,222 +1143,186 @@
       <button class="modal-close" onclick="closeModal()">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
-      <div class="mb-4 text-center">
-        <h3 class="text-xl font-semibold tracking-tight">Quick Book</h3>
-        <p class="text-sm text-muted-foreground">Pick a slot and we'll handle the rest.</p>
+      <div class="mb-6 text-center">
+        <h3 class="text-xl font-semibold tracking-tight mb-1">Quick Book</h3>
+        <p class="text-sm text-muted-foreground">Choose a meeting length</p>
       </div>
-      <div class="flex justify-center gap-2 mb-4">
-        <button class="tab-btn active rounded-lg px-4 py-2 text-xs sm:text-sm" data-modal-tab="15min" onclick="switchModalTab('15min')">15 min</button>
-        <button class="tab-btn rounded-lg px-4 py-2 text-xs sm:text-sm" data-modal-tab="30min" onclick="switchModalTab('30min')">30 min</button>
+      <div class="flex flex-col gap-3 px-4">
+        <button type="button" class="btn-primary book-link" data-url="https://cal.com/netclicksbyari/15min">
+          <span class="text-base">15 min</span>
+          <span class="text-xs opacity-70">Quick chat</span>
+        </button>
+        <button type="button" class="btn-primary book-link" data-url="https://cal.com/netclicksbyari/30min">
+          <span class="text-base">30 min</span>
+          <span class="text-xs opacity-70">Deep dive</span>
+        </button>
       </div>
-      <iframe id="modal-cal-iframe" class="cal-iframe" src="https://cal.com/netclicksbyari/15min?embed=true&theme=dark" title="Schedule a meeting" allow="camera; microphone; fullscreen"></iframe>
     </div>
   </div>
 
   <!-- FLOATING CTA -->
-  <button id="floating-cta" class="floating-cta" onclick="openModal()" aria-label="Quick book">
+  <button type="button" id="floating-cta" class="floating-cta cta-book-btn" aria-label="Quick book">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
   </button>
 
-  <!-- CDN LIBRARIES -->
-  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <!-- CDN LIBRARIES (cache-busted) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js?v=2.0.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js?v=2.0.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js?v=2.0.0"></script>
 
   <script>
   /* ============================================================
-     THREE.JS — CHROME CENTERPIECE + PARTICLE VORTEX
-     ============================================================ */
+          1. THREE.JS - 3D WIREFRAME SPHERE + PARTICLES
+  ============================================================ */
   (function initThree() {
     var container = document.getElementById('three-canvas')
     if (!container || typeof THREE === 'undefined') return
 
-    /* ---- Scene ---- */
     var scene = new THREE.Scene()
     scene.background = new THREE.Color(0x0a0a0a)
 
-    /* ---- Camera ---- */
-    var camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 1000)
-    camera.position.set(0, 0, 5.5)
+    var camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 200)
+    camera.position.z = 5
 
-    /* ---- Renderer ---- */
-    var renderer = new THREE.WebGLRenderer({
-      alpha: false,
-      antialias: true,
-      powerPreference: 'high-performance',
-    })
+    var renderer = new THREE.WebGLRenderer({ alpha: false, antialias: true })
     renderer.setSize(window.innerWidth, window.innerHeight)
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     renderer.toneMapping = THREE.ACESFilmicToneMapping
-    renderer.toneMappingExposure = 1.3
-    renderer.outputEncoding = THREE.sRGBEncoding
+    renderer.toneMappingExposure = 1.2
     container.appendChild(renderer.domElement)
 
-    /* ============================================================
-       ENVIRONMENT MAP — premium reflections
-       ============================================================ */
-    var pmremGenerator = new THREE.PMREMGenerator(renderer)
-    var envScene = new THREE.Scene()
-    envScene.background = new THREE.Color(0x0a0a22)
-
-    var envColors = [0x00f2ff, 0x8b5cf6, 0xff6b9d, 0xfbbf24, 0x34d399, 0xf472b6]
-    for (var i = 0; i < 12; i++) {
-      var sphereGeo = new THREE.SphereGeometry(0.4 + Math.random() * 0.6, 16, 16)
-      var sphereMat = new THREE.MeshBasicMaterial({
-        color: envColors[i % envColors.length],
-      })
-      var sphere = new THREE.Mesh(sphereGeo, sphereMat)
-      var theta = (i / 12) * Math.PI * 2 + Math.random() * 0.3
-      var phi = Math.random() * Math.PI * 2
-      var r = 4 + Math.random() * 3
-      sphere.position.set(
-        Math.cos(theta) * Math.sin(phi) * r,
-        Math.sin(theta) * Math.sin(phi) * r * 0.6,
-        Math.cos(phi) * r
-      )
-      envScene.add(sphere)
+    /* ---- Starfield ---- */
+    var STAR_COUNT = 3000
+    var starGeo = new THREE.BufferGeometry()
+    var starPos = new Float32Array(STAR_COUNT * 3)
+    for (var i = 0; i < STAR_COUNT; i++) {
+      var i3 = i * 3
+      starPos[i3] = (Math.random() - 0.5) * 200
+      starPos[i3 + 1] = (Math.random() - 0.5) * 200
+      starPos[i3 + 2] = (Math.random() - 0.5) * 200 - 20
     }
+    starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3))
+    var starMat = new THREE.PointsMaterial({ color: 0xffffff, size: 0.08, transparent: true, opacity: 0.6, sizeAttenuation: true })
+    var stars = new THREE.Points(starGeo, starMat)
+    scene.add(stars)
 
-    var envMap = pmremGenerator.fromScene(envScene, 0, 0.1, 100).texture
-    scene.environment = envMap
-    pmremGenerator.dispose()
+    /* ---- Main Sphere Group ---- */
+    var sphereGroup = new THREE.Group()
+    scene.add(sphereGroup)
 
-    /* ============================================================
-       CHROME / LIQUID-GLASS TORUS KNOT
-       ============================================================ */
-    var geometry = new THREE.TorusKnotGeometry(1.2, 0.4, 220, 36)
-    var material = new THREE.MeshPhysicalMaterial({
-      color: new THREE.Color(0.82, 0.86, 0.92),
-      metalness: 1.0,
-      roughness: 0.0,
-      clearcoat: 1.0,
-      clearcoatRoughness: 0.04,
-      reflectivity: 1.0,
-      envMapIntensity: 1.8,
-      emissive: new THREE.Color(0x0088aa),
-      emissiveIntensity: 0.04,
-    })
-    var mesh = new THREE.Mesh(geometry, material)
-    scene.add(mesh)
+    /* ---- Wireframe Sphere ---- */
+    var sphereGeo = new THREE.IcosahedronGeometry(2, 3)
+    var edgesGeo = new THREE.EdgesGeometry(sphereGeo)
+    var wireframeMat = new THREE.LineBasicMaterial({ color: 0x00f2ff, transparent: true, opacity: 0.15 })
+    var wireframe = new THREE.LineSegments(edgesGeo, wireframeMat)
+    sphereGroup.add(wireframe)
 
-    /* Second smaller orbiting ring for visual depth */
-    var ringGeo = new THREE.TorusKnotGeometry(0.6, 0.15, 120, 16)
-    var ringMat = new THREE.MeshPhysicalMaterial({
-      color: new THREE.Color(0x88bbdd),
-      metalness: 0.95,
-      roughness: 0.1,
-      clearcoat: 0.6,
-      envMapIntensity: 1.2,
-      transparent: true,
-      opacity: 0.6,
-    })
-    var ring = new THREE.Mesh(ringGeo, ringMat)
-    ring.position.x = 1.8
-    ring.position.y = 1.2
-    ring.position.z = -0.5
-    ring.scale.set(0.4, 0.4, 0.4)
-    scene.add(ring)
+    /* ---- Inner wireframe ---- */
+    var innerGeo = new THREE.IcosahedronGeometry(1.4, 2)
+    var innerEdges = new THREE.EdgesGeometry(innerGeo)
+    var innerWireframe = new THREE.LineSegments(innerEdges, new THREE.LineBasicMaterial({ color: 0x00f2ff, transparent: true, opacity: 0.08 }))
+    innerWireframe.rotation.x = 0.5
+    innerWireframe.rotation.y = 0.3
+    sphereGroup.add(innerWireframe)
 
-    /* ============================================================
-       PARTICLE VORTEX — 2,500 stardust particles
-       ============================================================ */
-    var particleCount = 2500
-    var posArray = new Float32Array(particleCount * 3)
-    var sizeArray = new Float32Array(particleCount)
-    var speedArray = new Float32Array(particleCount)
-    var orbitRadii = new Float32Array(particleCount)
-    var orbitAngles = new Float32Array(particleCount)
-    var orbitHeights = new Float32Array(particleCount)
-
-    for (var i = 0; i < particleCount; i++) {
-      var radius = 1.8 + Math.random() * 9
-      var angle = Math.random() * Math.PI * 2
-      var height = (Math.random() - 0.5) * 6
-      var spiralOffset = angle * 0.4
-
-      orbitRadii[i] = radius
-      orbitAngles[i] = angle
-      orbitHeights[i] = height
-
-      posArray[i * 3] = Math.cos(angle + spiralOffset) * radius
-      posArray[i * 3 + 1] = height
-      posArray[i * 3 + 2] = Math.sin(angle + spiralOffset) * radius
-
-      sizeArray[i] = 0.008 + Math.random() * 0.035
-      speedArray[i] = 0.08 + Math.random() * 0.3
+    /* ---- Orbital Rings ---- */
+    var ringPoints = 80
+    function makeRing(radius, yScale, color, opacity, rotX, rotZ) {
+      var positions = new Float32Array(ringPoints * 3)
+      for (var i = 0; i < ringPoints; i++) {
+        var theta = (i / ringPoints) * Math.PI * 2
+        positions[i * 3] = Math.cos(theta) * radius
+        positions[i * 3 + 1] = Math.sin(theta) * radius * yScale
+        positions[i * 3 + 2] = 0
+      }
+      var geo = new THREE.BufferGeometry()
+      geo.setAttribute('position', new THREE.BufferAttribute(positions, 3))
+      var line = new THREE.Line(geo, new THREE.LineBasicMaterial({ color: color, transparent: true, opacity: opacity }))
+      if (rotX) line.rotation.x = rotX
+      if (rotZ) line.rotation.z = rotZ
+      return line
     }
+    sphereGroup.add(makeRing(2.6, 0.3, 0x00f2ff, 0.06, 0.3, 0))
+    sphereGroup.add(makeRing(3.0, 0.3, 0x8b5cf6, 0.04, 0, 0.5))
 
+    /* ---- Particle Shell ---- */
+    var PARTICLE_COUNT = 4000
     var particleGeo = new THREE.BufferGeometry()
-    particleGeo.setAttribute('position', new THREE.BufferAttribute(posArray, 3))
-    particleGeo.setAttribute('size', new THREE.BufferAttribute(sizeArray, 1))
-
+    var particlePos = new Float32Array(PARTICLE_COUNT * 3)
+    var particleColors = new Float32Array(PARTICLE_COUNT * 3)
+    var baseColor = new THREE.Color(0x00f2ff)
+    for (var i = 0; i < PARTICLE_COUNT; i++) {
+      var i3 = i * 3
+      var radius = 2 * (0.8 + Math.random() * 0.8)
+      var theta = Math.random() * Math.PI * 2
+      var phi = Math.acos(2 * Math.random() - 1)
+      particlePos[i3] = radius * Math.sin(phi) * Math.cos(theta)
+      particlePos[i3 + 1] = radius * Math.sin(phi) * Math.sin(theta)
+      particlePos[i3 + 2] = radius * Math.cos(phi)
+      var c = baseColor.clone()
+      c.offsetHSL(Math.random() * 0.1 - 0.05, 0, Math.random() * 0.2 - 0.1)
+      particleColors[i3] = c.r
+      particleColors[i3 + 1] = c.g
+      particleColors[i3 + 2] = c.b
+    }
+    particleGeo.setAttribute('position', new THREE.BufferAttribute(particlePos, 3))
+    particleGeo.setAttribute('color', new THREE.BufferAttribute(particleColors, 3))
     var particleMat = new THREE.PointsMaterial({
-      color: 0x6688bb,
-      size: 0.04,
-      transparent: true,
-      opacity: 0.7,
-      blending: THREE.AdditiveBlending,
-      sizeAttenuation: true,
-      depthWrite: false,
+      size: 0.04, transparent: true, opacity: 0.6, vertexColors: true,
+      sizeAttenuation: true, blending: THREE.AdditiveBlending, depthWrite: false,
     })
     var particles = new THREE.Points(particleGeo, particleMat)
-    scene.add(particles)
+    sphereGroup.add(particles)
 
-    /* Store original positions for orbital recalculation */
-    var origPosArray = new Float32Array(posArray)
+    /* ---- Glow Dots ---- */
+    var GLOW_COUNT = 80
+    var glowGeo = new THREE.BufferGeometry()
+    var glowPos = new Float32Array(GLOW_COUNT * 3)
+    for (var i = 0; i < GLOW_COUNT; i++) {
+      var i3 = i * 3
+      var r = 2 * (1.5 + Math.random() * 3)
+      var theta = Math.random() * Math.PI * 2
+      var phi = Math.acos(2 * Math.random() - 1)
+      glowPos[i3] = r * Math.sin(phi) * Math.cos(theta)
+      glowPos[i3 + 1] = r * Math.sin(phi) * Math.sin(theta)
+      glowPos[i3 + 2] = r * Math.cos(phi)
+    }
+    glowGeo.setAttribute('position', new THREE.BufferAttribute(glowPos, 3))
+    var glowMat = new THREE.PointsMaterial({
+      color: 0x00f2ff, size: 0.06, transparent: true, opacity: 0.15,
+      sizeAttenuation: true, blending: THREE.AdditiveBlending, depthWrite: false,
+    })
+    var glowPoints = new THREE.Points(glowGeo, glowMat)
+    sphereGroup.add(glowPoints)
 
-    /* ============================================================
-       MOUSE PARALLAX
-       ============================================================ */
+    /* ---- Logo Sprite ---- */
+    var logoSprite = null
+    var textureLoader = new THREE.TextureLoader()
+    textureLoader.load(
+      'https://media.base44.com/images/public/69f7d4096d3d8c8cf5637b53/96f7a3ba3_logo.png',
+      function (texture) {
+        var spriteMat = new THREE.SpriteMaterial({
+          map: texture,
+          transparent: true,
+          opacity: 0.15,
+          blending: THREE.AdditiveBlending,
+          depthWrite: false,
+        })
+        logoSprite = new THREE.Sprite(spriteMat)
+        logoSprite.scale.set(3.5, 3.5, 1)
+        logoSprite.position.z = -2
+        scene.add(logoSprite)
+      }
+    )
+
+    /* ---- Mouse ---- */
     var mouse = { x: 0, y: 0, targetX: 0, targetY: 0 }
     document.addEventListener('mousemove', function (e) {
-      mouse.targetX = (e.clientX / window.innerWidth) * 2 - 1
-      mouse.targetY = -(e.clientY / window.innerHeight) * 2 + 1
+      mouse.targetX = (e.clientX / window.innerWidth - 0.5) * 2
+      mouse.targetY = (e.clientY / window.innerHeight - 0.5) * 1.2
     })
 
-    /* ============================================================
-       SCROLL MORPH STATE
-       ============================================================ */
-    var morphState = { x: 0, y: 0, z: 0, scale: 0.01, rotX: 0, rotY: 0, rotZ: 0 }
-
-    /* ---- Entrance animation: scale 0 → 1 ---- */
-    gsap.to(morphState, {
-      scale: 1,
-      duration: 2.2,
-      ease: 'power4.out',
-      delay: 0.3,
-    })
-
-    /* ---- Scroll morph: shrink & fly to navbar logo position ---- */
-    var morphTween = gsap.to(morphState, {
-      x: -3.0,
-      y: 2.4,
-      z: 1.2,
-      scale: 0.2,
-      rotX: Math.PI * 2.5,
-      rotY: Math.PI * 4,
-      ease: 'power2.inOut',
-      scrollTrigger: {
-        trigger: '#hero',
-        start: 'top top',
-        end: 'bottom top',
-        scrub: 1.8,
-      },
-    })
-
-    /* ---- Fade the brand text as the morph progresses ---- */
-    gsap.to('.brand-text', {
-      opacity: 0,
-      ease: 'power2.out',
-      scrollTrigger: {
-        trigger: '#hero',
-        start: 'top 20%',
-        end: 'bottom top',
-        scrub: true,
-      },
-    })
-
-    /* ---- Scroll progress for particle acceleration ---- */
+    /* ---- Scroll Tracking ---- */
     var scrollProgress = 0
     ScrollTrigger.create({
       trigger: document.body,
@@ -787,98 +1331,162 @@
       onUpdate: function (self) { scrollProgress = self.progress },
     })
 
-    /* ============================================================
-       ANIMATION LOOP
-       ============================================================ */
+    var colorStops = [
+      { pos: 0, color: new THREE.Color(0x00f2ff) },
+      { pos: 0.3, color: new THREE.Color(0x8b5cf6) },
+      { pos: 0.6, color: new THREE.Color(0xec4899) },
+      { pos: 1, color: new THREE.Color(0xf43f5e) },
+    ]
+
+    function lerpColor(progress) {
+      for (var i = 0; i < colorStops.length - 1; i++) {
+        var a = colorStops[i], b = colorStops[i + 1]
+        if (progress >= a.pos && progress <= b.pos) {
+          var t = (progress - a.pos) / (b.pos - a.pos)
+          return a.color.clone().lerp(b.color, t)
+        }
+      }
+      return colorStops[colorStops.length - 1].color.clone()
+    }
+
+    /* ---- Entrance ---- */
+    sphereGroup.scale.set(0.01, 0.01, 0.01)
+    gsap.to(sphereGroup.scale, {
+      x: 1, y: 1, z: 1,
+      duration: 2,
+      ease: 'power4.out',
+      delay: 0.2,
+    })
+
+    /* ---- Animation Loop ---- */
+    var clock = { getElapsedTime: function () { return Date.now() / 1000 } }
+
     function animate() {
       requestAnimationFrame(animate)
-
+      var elapsed = Date.now() / 1000
       var sp = scrollProgress
 
-      /* Smooth mouse follow */
-      mouse.x += (mouse.targetX - mouse.x) * 0.05
-      mouse.y += (mouse.targetY - mouse.y) * 0.05
+      /* Auto-rotation */
+      sphereGroup.rotation.y += 0.0025
+      sphereGroup.rotation.x += 0.0008
+      innerWireframe.rotation.x += 0.002
+      innerWireframe.rotation.y += 0.003
 
-      /* ---- Main mesh: read from morphState + add mouse/float on top ---- */
-      var currentScale = morphState.scale
+      /* Rings */
+      sphereGroup.children.forEach(function (child) {
+        if (child.isLine && child !== wireframe && child !== innerWireframe) {
+          child.rotation.z += 0.001
+        }
+      })
 
-      mesh.position.x = morphState.x + mouse.x * 0.18 * currentScale
-      mesh.position.y = morphState.y + mouse.y * 0.18 * currentScale
-      mesh.position.z = morphState.z
+      /* Stars drift */
+      stars.rotation.y += 0.0001
 
-      mesh.scale.set(currentScale, currentScale, currentScale)
+      /* Mouse parallax */
+      mouse.x += (mouse.targetX - mouse.x) * 0.03
+      mouse.y += (mouse.targetY - mouse.y) * 0.03
+      camera.position.x = mouse.x * 0.4
+      camera.lookAt(0, 0, 0)
 
-      mesh.rotation.x = morphState.rotX + mouse.y * 0.08
-      mesh.rotation.y = morphState.rotY + mouse.x * 0.08
-      mesh.rotation.z = morphState.rotZ + Math.sin(Date.now() * 0.0002) * 0.02
+      /* Scroll: camera zoom + color shift */
+      camera.position.z = 5 + sp * 16
+      camera.position.y = sp * -1.5
 
-      /* Subtle hover float */
-      mesh.position.y += Math.sin(Date.now() * 0.0003 + 1) * 0.04 * currentScale
+      var scale = 1 - sp * 0.7
+      sphereGroup.scale.set(scale, scale, scale)
 
-      /* ---- Orbiting ring ---- */
-      ring.position.x = morphState.x + 1.6 * currentScale + Math.sin(Date.now() * 0.0004) * 0.3 * currentScale
-      ring.position.y = morphState.y + 1.0 * currentScale + Math.cos(Date.now() * 0.0005) * 0.2 * currentScale
-      ring.position.z = morphState.z - 0.3 * currentScale
-      ring.scale.set(0.35 * currentScale, 0.35 * currentScale, 0.35 * currentScale)
-      ring.rotation.x += 0.008
-      ring.rotation.y += 0.015
+      wireframe.material.opacity = 0.15 * (1 - sp * 0.7)
+      innerWireframe.material.opacity = 0.08 * (1 - sp * 0.7)
+      particleMat.opacity = 0.6 * (1 - sp * 0.5)
+      glowMat.opacity = 0.15 * (1 - sp * 0.6)
 
-      /* ---- Particle vortex orbital motion ---- */
-      var positions = particleGeo.attributes.position.array
-      var baseSpeed = 0.0004
-      var scrollBoost = sp * 0.002
-      var rotSpeed = baseSpeed + scrollBoost
+      var c = lerpColor(sp)
+      wireframe.material.color.copy(c)
+      innerWireframe.material.color.copy(c)
+      particleMat.color.copy(c)
+      glowMat.color.copy(c)
 
-      for (var i = 0; i < particleCount; i++) {
-        orbitAngles[i] += rotSpeed * speedArray[i]
-        var angle = orbitAngles[i] + orbitAngles[i] * 0.1
-        var r = orbitRadii[i]
-        var h = orbitHeights[i] + Math.sin(Date.now() * 0.0002 * speedArray[i]) * 0.2
-
-        positions[i * 3] = Math.cos(angle) * r
-        positions[i * 3 + 1] = h
-        positions[i * 3 + 2] = Math.sin(angle) * r
+      /* Logo sprite pulse + fade on scroll */
+      if (logoSprite) {
+        logoSprite.material.opacity = 0.08 + Math.sin(elapsed * 0.3) * 0.04
+        logoSprite.material.opacity *= (1 - sp * 0.8)
       }
-      particleGeo.attributes.position.needsUpdate = true
 
-      /* Particle system as a whole drifts with scroll */
-      particles.position.z = -sp * 2
-
-      /* Slight particle opacity fade with scroll depth */
-      particleMat.opacity = 0.7 - sp * 0.25
+      /* Particle pulse */
+      particleMat.size = 0.04 + Math.sin(elapsed * 0.5) * 0.005
 
       renderer.render(scene, camera)
     }
     animate()
 
-    /* ============================================================
-       RESIZE HANDLER
-       ============================================================ */
+    /* ---- Resize ---- */
     function onResize() {
-      var w = window.innerWidth
-      var h = window.innerHeight
+      var w = window.innerWidth, h = window.innerHeight
       camera.aspect = w / h
       camera.updateProjectionMatrix()
       renderer.setSize(w, h)
-
-      if (w < 640) {
-        camera.position.z = 8
-      } else if (w < 1024) {
-        camera.position.z = 6.5
-      } else {
-        camera.position.z = 5.5
-      }
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     }
     window.addEventListener('resize', onResize)
-    onResize()
   })()
 
   /* ============================================================
-     GSAP — CONTENT SCROLL ANIMATIONS
+     CUSTOM CURSOR — exponential smooth tracking
+     ============================================================ */
+  (function initCursor() {
+    var ring = document.getElementById('cursor-ring')
+    if (!ring) return
+    var cx = 0, cy = 0, rx = 0, ry = 0
+
+    document.addEventListener('mousemove', function (e) {
+      cx = e.clientX
+      cy = e.clientY
+    })
+
+    /* Also track for touch devices via a hidden state */
+    document.querySelectorAll('.glass-card, .btn-primary, .btn-secondary, a, button').forEach(function (el) {
+      el.addEventListener('mouseenter', function () { ring.classList.add('hovering') })
+      el.addEventListener('mouseleave', function () { ring.classList.remove('hovering') })
+    })
+
+    function tick() {
+      requestAnimationFrame(tick)
+      rx += (cx - rx) * 0.18
+      ry += (cy - ry) * 0.18
+      ring.style.left = rx + 'px'
+      ring.style.top = ry + 'px'
+    }
+    tick()
+  })()
+
+  /* ============================================================
+     GSAP — PAGE LOAD + CONTENT SCROLL ANIMATIONS
      ============================================================ */
   (function initGSAP() {
     gsap.registerPlugin(ScrollTrigger)
 
+    /* ---- Page load overlay ---- */
+    var loader = document.getElementById('page-loader')
+    if (loader) {
+      gsap.to(loader, {
+        opacity: 0,
+        duration: 0.8,
+        delay: 0.6,
+        ease: 'power3.out',
+        onComplete: function () { loader.style.display = 'none' },
+      })
+    }
+
+    /* ---- Hero entrance ---- */
+    gsap.from('#hero .relative.z-10 > *', {
+      y: 70,
+      opacity: 0,
+      duration: 1.2,
+      stagger: 0.12,
+      ease: 'power4.out',
+    })
+
+    /* ---- Navbar scroll ---- */
     ScrollTrigger.create({
       trigger: document.body,
       start: 'top -100px',
@@ -902,27 +1510,39 @@
       },
     })
 
-    gsap.from('#hero .relative.z-10 > *', {
-      y: 70,
-      opacity: 0,
-      duration: 1.2,
-      stagger: 0.12,
-      ease: 'power4.out',
+    /* ---- Scroll reveals for all sections ---- */
+    function revealSection(triggerSel, childSel, opts) {
+      opts = opts || {}
+      gsap.from(childSel, {
+        y: opts.y || 60,
+        opacity: 0,
+        duration: opts.duration || 1.2,
+        stagger: opts.stagger || 0.1,
+        ease: opts.ease || 'power4.out',
+        scrollTrigger: {
+          trigger: triggerSel,
+          start: opts.start || 'top 80%',
+          once: true,
+        },
+      })
+    }
+
+    revealSection('#services .grid', '.service-card')
+    revealSection('#about .grid', '#about .glass-card', { y: 50, stagger: 0.15 })
+    revealSection('#about blockquote', '#about blockquote', { y: 40 })
+    revealSection('#about .grid', '#about .grid > div:first-child', { y: 40 })
+    revealSection('#process .grid-cols-4', '.process-step', { stagger: 0.15 })
+    revealSection('#process .sm\\:hidden', '.process-step', { stagger: 0.15 })
+    revealSection('#pricing .lg\\:grid-cols-3', '.pricing-card', { stagger: 0.15 })
+    revealSection('#testimonials .md\\:grid-cols-3', '.testimonial-card', { stagger: 0.15 })
+    revealSection('#clients .md\\:grid-cols-6', '#clients .border', { stagger: 0.06 })
+    revealSection('#faq .faq-list', '.faq-item', { stagger: 0.08 })
+    revealSection('#blog .md\\:grid-cols-3', '.blog-card', { stagger: 0.15 })
+    revealSection('#contact form', '.contact-input, #contact .btn-primary, #contact select', {
+      stagger: 0.1, y: 30,
     })
 
-    gsap.from('.service-card', {
-      y: 100,
-      opacity: 0,
-      duration: 1.4,
-      stagger: 0.12,
-      ease: 'power4.out',
-      scrollTrigger: {
-        trigger: '#services .grid',
-        start: 'top 82%',
-        once: true,
-      },
-    })
-
+    /* ---- Booking section ---- */
     gsap.from('#booking .glass', {
       y: 80,
       opacity: 0,
@@ -935,6 +1555,7 @@
       },
     })
 
+    /* ---- Floating CTA ---- */
     ScrollTrigger.create({
       trigger: '#booking',
       start: 'top bottom',
@@ -947,29 +1568,155 @@
   })()
 
   /* ============================================================
-     TAB SWITCHING — 15min / 30min
+     CARD 3D TILT + MAGNETIC SNAP — parallax + 30px pull
      ============================================================ */
-  var CAL_URLS = {
-    '15min': 'https://cal.com/netclicksbyari/15min?embed=true&theme=dark',
-    '30min': 'https://cal.com/netclicksbyari/30min?overlayCalendar=true&embed=true&theme=dark',
-  }
-  var TAB_LABELS = { '15min': 'Quick call', '30min': 'Deep dive' }
+  (function initCardTilt() {
+    var cards = document.querySelectorAll('.glass-card, .pricing-card, .testimonial-card, .blog-card, .process-step')
+    var MAGNET_RADIUS = 30
 
-  function switchTab(tabId) {
-    document.querySelectorAll('[data-tab]').forEach(function (b) { b.classList.remove('active') })
-    document.querySelector('[data-tab="' + tabId + '"]').classList.add('active')
-    document.getElementById('tab-description').textContent = TAB_LABELS[tabId]
-    document.getElementById('cal-iframe').src = CAL_URLS[tabId]
-  }
+    cards.forEach(function (card) {
+      card.addEventListener('mousemove', function (e) {
+        var rect = card.getBoundingClientRect()
+        var nx = (e.clientX - rect.left) / rect.width - 0.5
+        var ny = (e.clientY - rect.top) / rect.height - 0.5
 
-  function switchModalTab(tabId) {
-    document.querySelectorAll('[data-modal-tab]').forEach(function (b) { b.classList.remove('active') })
-    document.querySelector('[data-modal-tab="' + tabId + '"]').classList.add('active')
-    document.getElementById('modal-cal-iframe').src = CAL_URLS[tabId]
-  }
+        /* 3D perspective tilt */
+        var tiltX = nx * 6
+        var tiltY = -ny * 6
+
+        /* Magnetic snap: translate card toward cursor (bounded by MAGNET_RADIUS) */
+        var magX = nx * MAGNET_RADIUS
+        var magY = ny * MAGNET_RADIUS
+
+        var totalY = magY - 6
+        card.style.transform =
+          'perspective(800px) rotateY(' + tiltX + 'deg) rotateX(' + tiltY + 'deg) ' +
+          'translateX(' + magX.toFixed(1) + 'px) translateY(' + totalY.toFixed(1) + 'px) scale(1.02)'
+      })
+      card.addEventListener('mouseleave', function () {
+        card.style.transform = ''
+      })
+    })
+  })()
 
   /* ============================================================
-     MODAL
+     CONTACT FORM — GSAP focus + success message
+     ============================================================ */
+  (function initContact() {
+    var form = document.getElementById('contact-form')
+    if (!form) return
+    var inputs = form.querySelectorAll('.contact-input')
+    var success = document.getElementById('form-success')
+
+    inputs.forEach(function (el) {
+      el.addEventListener('focus', function () {
+        gsap.to(el, { scale: 1.01, duration: 0.2, ease: 'power2.out' })
+      })
+      el.addEventListener('blur', function () {
+        gsap.to(el, { scale: 1, duration: 0.2, ease: 'power2.out' })
+      })
+    })
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault()
+      var data = new FormData(form)
+      fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
+        .then(function (r) { return r.json() })
+        .then(function (res) {
+          if (res.ok) {
+            form.reset()
+            success.classList.remove('hidden')
+            gsap.from(success, { opacity: 0, y: 10, duration: 0.5 })
+            setTimeout(function () { success.classList.add('hidden') }, 5000)
+          } else {
+            alert('Something went wrong. Please try again.')
+          }
+        })
+        .catch(function () { alert('Network error. Please try again.') })
+    })
+  })()
+
+  /* ============================================================
+     FAQ ACCORDION — GSAP smooth toggle
+     ============================================================ */
+  (function initFAQ() {
+    var items = document.querySelectorAll('.faq-item')
+    items.forEach(function (item) {
+      var btn = item.querySelector('.faq-question')
+      var answer = item.querySelector('.faq-answer')
+      var arrow = item.querySelector('.faq-arrow')
+      if (!btn || !answer) return
+      btn.addEventListener('click', function () {
+        var isOpen = answer.style.maxHeight !== '0px' && answer.style.maxHeight !== ''
+        gsap.to(answer, { maxHeight: isOpen ? 0 : answer.scrollHeight, duration: 0.4, ease: 'power3.inOut' })
+        gsap.to(arrow, { rotate: isOpen ? 0 : 180, duration: 0.3 })
+      })
+    })
+  })()
+
+  /* ============================================================
+     HAMBURGER MENU — GSAP drawer
+     ============================================================ */
+  (function initHamburger() {
+    var btn = document.getElementById('hamburger-btn')
+    var drawer = document.getElementById('mobile-drawer')
+    var backdrop = document.getElementById('drawer-backdrop')
+    var panel = document.getElementById('drawer-panel')
+    var l1 = document.getElementById('hl1')
+    var l2 = document.getElementById('hl2')
+    var l3 = document.getElementById('hl3')
+    if (!btn || !drawer) return
+
+    var open = false
+    var tl = gsap.timeline({ paused: true, reversed: true })
+    tl.to(backdrop, { opacity: 0.6, duration: 0.4, ease: 'power3.out' })
+    tl.to(panel, { x: 0, duration: 0.5, ease: 'power4.out' }, '-=0.3')
+    tl.to(l1, { y: 5, rotation: 45, duration: 0.3 }, '-=0.4')
+    tl.to(l3, { y: -5, rotation: -45, duration: 0.3 }, '-=0.3')
+    tl.to(l2, { opacity: 0, duration: 0.2 }, '-=0.3')
+
+    function toggle() {
+      open = !open
+      if (open) {
+        drawer.classList.add('active')
+        tl.play()
+      } else {
+        tl.reverse()
+        setTimeout(function () { drawer.classList.remove('active') }, 500)
+      }
+    }
+
+    btn.addEventListener('click', toggle)
+
+    backdrop.addEventListener('click', toggle)
+
+    drawer.querySelectorAll('.drawer-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        if (open) toggle()
+      })
+    })
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && open) toggle()
+    })
+  })()
+
+  /* ============================================================
+     BOOKING — open cal.com in new tab
+     ============================================================ */
+  document.body.setAttribute('data-js-loaded', 'true')
+
+  document.body.addEventListener('click', function (e) {
+    var btn = e.target.closest('.book-link')
+    if (btn) {
+      e.preventDefault()
+      closeModal()
+      window.open(btn.getAttribute('data-url'), '_blank')
+    }
+  })
+
+  /* ============================================================
+     MODAL — triggered only by .cta-book-btn
      ============================================================ */
   function openModal() {
     document.getElementById('booking-modal').classList.add('active')
@@ -981,13 +1728,43 @@
     document.body.classList.remove('modal-open')
   }
 
-  document.getElementById('booking-modal').addEventListener('click', function (e) {
-    if (e.target === this) closeModal()
+  /* All .cta-book-btn elements fire the booking modal */
+  function initModal() {
+    document.querySelectorAll('.cta-book-btn').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault()
+        openModal()
+      })
+    })
+
+    document.getElementById('booking-modal').addEventListener('click', function (e) {
+      if (e.target === this) closeModal()
+    })
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeModal()
+    })
+  }
+
+  /* Fire modal setup on both DOM ready and immediately (safety net) */
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initModal)
+  } else {
+    initModal()
+  }
+
+  /* Also catch clicks via event delegation as a fallback */
+  document.body.addEventListener('click', function (e) {
+    var btn = e.target.closest('.cta-book-btn')
+    if (btn) {
+      e.preventDefault()
+      openModal()
+    }
   })
 
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeModal()
-  })
+  /* Expose modal functions globally for debugging */
+  window.openModal = openModal
+  window.closeModal = closeModal
   </script>
 </body>
 </html>
